@@ -52,8 +52,6 @@ import com.example.ui.theme.CardBottomGradient
 import com.example.ui.theme.CardTopGradient
 import com.example.ui.theme.CoralRed
 import com.example.ui.theme.EmeraldGreen
-import com.example.ui.theme.EmeraldPillBorder
-import com.example.ui.theme.EmeraldPillText
 import com.example.ui.theme.JetBrainsMonoFontFamily
 import com.example.ui.theme.LinkCyan
 import com.example.ui.theme.LiveCmpCyan
@@ -62,6 +60,7 @@ import com.example.ui.theme.SellBadgeBg
 import com.example.ui.theme.SellBadgeText
 import com.example.ui.theme.TargetPillBg
 import com.example.ui.theme.TargetPillBorder
+import com.example.ui.theme.TargetPillText
 import com.example.ui.theme.TextMuted
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.TileBorderSlate
@@ -208,7 +207,7 @@ fun PickCard(
                             fontFamily = JetBrainsMonoFontFamily,
                             fontWeight = FontWeight.Bold,
                             fontSize = 12.sp,
-                            color = EmeraldPillText,
+                            color = TargetPillText,
                             modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
                         )
                     }
@@ -315,7 +314,7 @@ private fun StatusBadge(status: PickStatus) {
         PickStatus.T1_HIT -> Quad(
             stringResource(R.string.status_t1_hit),
             BuyBadgeBg,
-            EmeraldPillBorder,
+            TargetPillBorder,
             BuyBadgeText,
         )
         PickStatus.SL_HIT -> Quad(

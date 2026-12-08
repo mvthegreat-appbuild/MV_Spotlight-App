@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Trade Spotlight</string>
+    <string name="app_name">MV Trade Spotlight</string>
     <string name="search_placeholder">Search stock or broker…</string>
     <string name="clear_search">Clear search</string>
     <string name="refresh">Refresh</string>

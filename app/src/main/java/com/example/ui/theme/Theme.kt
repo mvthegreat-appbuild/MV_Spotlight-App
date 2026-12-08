@@ -8,12 +8,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.dp
 
 private val TradeSpotlightColorScheme = darkColorScheme(
-    primary = EmeraldGreen,
-    onPrimary = DeepNavyBg,
+    primary = GoldenYellow,
+    onPrimary = MidnightBlack,
     primaryContainer = EmeraldPillBg,
     onPrimaryContainer = EmeraldPillText,
-    secondary = LinkCyan,
-    onSecondary = DeepNavyBg,
+    secondary = GoldenYellow,
+    onSecondary = MidnightBlack,
     secondaryContainer = NavySurfaceVariant,
     onSecondaryContainer = TextPrimary,
     tertiary = CoralRed,

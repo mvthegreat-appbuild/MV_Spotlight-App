@@ -1,6 +1,7 @@
 package com.example.ui
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -33,7 +34,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Search
-import androidx.compose.material.icons.rounded.ShowChart
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -54,13 +54,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
@@ -78,6 +81,7 @@ import com.example.ui.theme.EmeraldGreen
 import com.example.ui.theme.EmeraldPillBg
 import com.example.ui.theme.EmeraldPillBorder
 import com.example.ui.theme.EmeraldPillText
+import com.example.ui.theme.GoldenYellow
 import com.example.ui.theme.HeaderBottomGradient
 import com.example.ui.theme.HeaderTopGradient
 import com.example.ui.theme.NavySurfaceVariant
@@ -186,7 +190,7 @@ fun TradeSpotlightScreen(
                                     unfocusedBorderColor = BorderSlate,
                                     focusedTextColor = TextPrimary,
                                     unfocusedTextColor = TextPrimary,
-                                    cursorColor = EmeraldGreen,
+                                    cursorColor = GoldenYellow,
                                 ),
                                 modifier = Modifier
                                     .fillMaxWidth()
@@ -352,26 +356,22 @@ private fun HeaderBanner(
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier.weight(1f),
             ) {
-                Box(
+                Image(
+                    painter = painterResource(id = R.drawable.mv_app_logo),
+                    contentDescription = stringResource(R.string.app_name),
+                    contentScale = ContentScale.Crop,
                     modifier = Modifier
-                        .size(34.dp)
-                        .clip(RoundedCornerShape(9.dp))
-                        .background(EmeraldPillBg)
-                        .border(1.dp, EmeraldPillBorder, RoundedCornerShape(9.dp)),
-                    contentAlignment = Alignment.Center,
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.ShowChart,
-                        contentDescription = null,
-                        tint = EmeraldGreen,
-                        modifier = Modifier.size(20.dp),
-                    )
-                }
+                        .size(40.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                        .testTag("app_logo"),
+                )
                 Spacer(modifier = Modifier.width(10.dp))
                 Text(
                     text = stringResource(R.string.app_name),
                     style = MaterialTheme.typography.headlineSmall,
                     color = TextPrimary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
 
@@ -384,7 +384,7 @@ private fun HeaderBanner(
             ) {
                 if (uiState.isRefreshing) {
                     CircularProgressIndicator(
-                        color = EmeraldGreen,
+                        color = GoldenYellow,
                         strokeWidth = 2.dp,
                         modifier = Modifier.size(20.dp),
                     )
@@ -392,7 +392,7 @@ private fun HeaderBanner(
                     Icon(
                         imageVector = Icons.Rounded.Refresh,
                         contentDescription = stringResource(R.string.refresh_picks),
-                        tint = EmeraldGreen,
+                        tint = GoldenYellow,
                     )
                 }
             }
@@ -458,10 +458,10 @@ private fun HeaderBanner(
                     val lastTime = remember(syncStatus.lastSuccessMillis) {
                         PickFormatters.formatCurrentTime(syncStatus.lastSuccessMillis)
                     }
-                    stringResource(R.string.auto_update_last_success, lastTime) to EmeraldGreen.copy(alpha = 0.9f)
+                    stringResource(R.string.auto_update_last_success, lastTime) to GoldenYellow
                 }
                 else ->
-                    stringResource(R.string.auto_update_schedule) to EmeraldGreen.copy(alpha = 0.9f)
+                    stringResource(R.string.auto_update_schedule) to GoldenYellow
             }
             Text(
                 text = syncText,
@@ -474,8 +474,8 @@ private fun HeaderBanner(
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .height(1.dp)
-            .background(BorderSlate),
+            .height(1.5.dp)
+            .background(GoldenYellow.copy(alpha = 0.85f)),
     )
 }
 
@@ -528,7 +528,7 @@ private fun EmptyStateCard(
     ) {
         if (showSpinner) {
             CircularProgressIndicator(
-                color = EmeraldGreen,
+                color = GoldenYellow,
                 strokeWidth = 2.5.dp,
                 modifier = Modifier.size(28.dp),
             )
