@@ -36,6 +36,7 @@ interface PicksDataSource {
 class PicksRepository(
     context: Context,
     private val client: OkHttpClient = defaultClient(),
+    private val scraper: MoneycontrolSpotlightScraper = MoneycontrolSpotlightScraper(client),
 ) : PicksDataSource {
 
     private val appContext = context.applicationContext
@@ -47,12 +48,30 @@ class PicksRepository(
 
     override suspend fun fetchPicks(): PicksFetchResult = withContext(Dispatchers.IO) {
         val remoteJson = fetchRemoteJson()
-        if (remoteJson != null) {
-            val parsed = parseJson(remoteJson)
-            if (parsed != null) {
-                writeCache(remoteJson)
-                return@withContext PicksFetchResult.Success(parsed, DataSource.REMOTE)
-            }
+        val remoteParsed = remoteJson?.let(::parseJson)?.takeIf { it.picks.isNotEmpty() }
+
+        // If our own repo JSON is fresh (updated within 12 hours), use it immediately.
+        if (remoteParsed != null && isFresh(remoteParsed)) {
+            writeCache(remoteJson)
+            return@withContext PicksFetchResult.Success(remoteParsed, DataSource.REMOTE)
+        }
+
+        // Otherwise scrape Moneycontrol Trade Spotlight directly on-device so the app
+        // stays completely independent and never fails if a remote repo workflow lags.
+        val scraped = scraper.scrapeLatestPicks()
+        if (scraped != null && scraped.picks.isNotEmpty()) {
+            val basePicks = remoteParsed?.picks
+                ?: readCache()?.let(::parseJson)?.picks
+                ?: readBundledAsset()?.let(::parseJson)?.picks
+                ?: emptyList()
+            val merged = mergePicks(scraped, basePicks)
+            writeCache(adapter.toJson(merged))
+            return@withContext PicksFetchResult.Success(merged, DataSource.REMOTE)
+        }
+
+        if (remoteParsed != null && remoteJson != null) {
+            writeCache(remoteJson)
+            return@withContext PicksFetchResult.Success(remoteParsed, DataSource.REMOTE)
         }
 
         val cachedJson = readCache()
@@ -72,6 +91,68 @@ class PicksRepository(
         }
 
         PicksFetchResult.Error("Unable to load picks. Check internet connection and try again.")
+    }
+
+    private fun isFresh(response: PicksResponse, nowMillis: Long = System.currentTimeMillis()): Boolean {
+        val updatedMillis = parseIsoMillis(response.updated) ?: return false
+        return (nowMillis - updatedMillis) in 0L..FRESHNESS_WINDOW_MS
+    }
+
+    private fun parseIsoMillis(isoString: String): Long? {
+        val normalized = Regex("""\.(\d{3})\d+""").replace(isoString) { ".${it.groupValues[1]}" }
+        val patterns = listOf(
+            "yyyy-MM-dd'T'HH:mm:ss.SSSXXX",
+            "yyyy-MM-dd'T'HH:mm:ssXXX",
+            "yyyy-MM-dd'T'HH:mm:ss.SSS'Z'",
+            "yyyy-MM-dd'T'HH:mm:ss'Z'",
+        )
+        for (pattern in patterns) {
+            try {
+                val sdf = java.text.SimpleDateFormat(pattern, java.util.Locale.US)
+                if (pattern.endsWith("'Z'")) {
+                    sdf.timeZone = java.util.TimeZone.getTimeZone("UTC")
+                }
+                val parsed = sdf.parse(normalized)
+                if (parsed != null) return parsed.time
+            } catch (_: Exception) {
+                // Try next pattern
+            }
+        }
+        return null
+    }
+
+    private fun mergePicks(
+        scraped: PicksResponse,
+        existingPicks: List<com.example.data.model.StockPick>,
+    ): PicksResponse {
+        val cutoffMillis = System.currentTimeMillis() - scraped.days * 86_400_000L
+        val cutoffDate = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).apply {
+            timeZone = java.util.TimeZone.getTimeZone("UTC")
+        }.format(java.util.Date(cutoffMillis))
+
+        val map = LinkedHashMap<String, com.example.data.model.StockPick>()
+        for (pick in existingPicks) {
+            if (pick.date >= cutoffDate) {
+                val key = "${pick.stock.trim().lowercase(java.util.Locale.US)}|${pick.call.uppercase(java.util.Locale.US)}|${pick.date}"
+                map[key] = pick
+            }
+        }
+        for (pick in scraped.picks) {
+            if (pick.date >= cutoffDate) {
+                val key = "${pick.stock.trim().lowercase(java.util.Locale.US)}|${pick.call.uppercase(java.util.Locale.US)}|${pick.date}"
+                map[key] = pick
+            }
+        }
+        val sorted = map.values.sortedWith(
+            compareByDescending<com.example.data.model.StockPick> { it.date }.thenBy { it.stock },
+        )
+        val articles = sorted.mapNotNull { it.link.takeIf(String::isNotBlank) }.toSet().size
+        return PicksResponse(
+            updated = scraped.updated,
+            days = scraped.days,
+            articles = articles,
+            picks = sorted,
+        )
     }
 
     private fun fetchRemoteJson(): String? {
@@ -127,9 +208,10 @@ class PicksRepository(
 
     companion object {
         const val PICKS_JSON_URL =
-            "https://raw.githubusercontent.com/mvthegreat-appbuild/MV_TradeSpotlight/main/picks.json"
+            "https://raw.githubusercontent.com/mvthegreat-appbuild/MV_Spotlight/main/picks.json"
         private const val CACHE_FILENAME = "picks_cache.json"
         private const val BUNDLED_ASSET_NAME = "picks.json"
+        private const val FRESHNESS_WINDOW_MS = 12L * 60L * 60L * 1000L
 
         private fun defaultClient(): OkHttpClient = OkHttpClient.Builder()
             .connectTimeout(15, TimeUnit.SECONDS)

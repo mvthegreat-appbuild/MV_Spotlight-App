@@ -129,20 +129,76 @@ class ExampleUnitTest {
     }
 
     @Test
-    fun `calculateInitialDelayToNext8AmMillis schedules same day before 8am and next day after 8am`() {
+    fun `calculateInitialDelayToNext830AmMillis and 8PmMillis schedule same day before and next day after`() {
         val utc = java.util.TimeZone.getTimeZone("UTC")
-        val before8Am = java.util.Calendar.getInstance(utc).apply {
-            set(2026, java.util.Calendar.NOVEMBER, 24, 6, 30, 0)
+        val before830Am = java.util.Calendar.getInstance(utc).apply {
+            set(2026, java.util.Calendar.NOVEMBER, 24, 7, 0, 0)
             set(java.util.Calendar.MILLISECOND, 0)
         }.timeInMillis
-        val delayBefore = com.example.data.sync.DailySyncScheduler.calculateInitialDelayToNext8AmMillis(before8Am, utc)
+        val delayBefore = com.example.data.sync.DailySyncScheduler.calculateInitialDelayToNext830AmMillis(before830Am, utc)
         assertEquals(90L * 60L * 1000L, delayBefore)
 
-        val after8Am = java.util.Calendar.getInstance(utc).apply {
-            set(2026, java.util.Calendar.NOVEMBER, 24, 9, 0, 0)
+        val after830Am = java.util.Calendar.getInstance(utc).apply {
+            set(2026, java.util.Calendar.NOVEMBER, 24, 9, 30, 0)
             set(java.util.Calendar.MILLISECOND, 0)
         }.timeInMillis
-        val delayAfter = com.example.data.sync.DailySyncScheduler.calculateInitialDelayToNext8AmMillis(after8Am, utc)
+        val delayAfter = com.example.data.sync.DailySyncScheduler.calculateInitialDelayToNext830AmMillis(after830Am, utc)
         assertEquals(23L * 60L * 60L * 1000L, delayAfter)
+
+        val before8Pm = java.util.Calendar.getInstance(utc).apply {
+            set(2026, java.util.Calendar.NOVEMBER, 24, 18, 30, 0)
+            set(java.util.Calendar.MILLISECOND, 0)
+        }.timeInMillis
+        val delayBefore8Pm = com.example.data.sync.DailySyncScheduler.calculateInitialDelayToNext8PmMillis(before8Pm, utc)
+        assertEquals(90L * 60L * 1000L, delayBefore8Pm)
+
+        val after8Pm = java.util.Calendar.getInstance(utc).apply {
+            set(2026, java.util.Calendar.NOVEMBER, 24, 21, 0, 0)
+            set(java.util.Calendar.MILLISECOND, 0)
+        }.timeInMillis
+        val delayAfter8Pm = com.example.data.sync.DailySyncScheduler.calculateInitialDelayToNext8PmMillis(after8Pm, utc)
+        assertEquals(23L * 60L * 60L * 1000L, delayAfter8Pm)
+    }
+
+    @Test
+    fun `MoneycontrolSpotlightScraper parses BUY and SELL picks from article html`() {
+        val sampleHtml = """
+            <html>
+              <head>
+                <meta property="og:title" content="Trade Spotlight: How should you trade Federal Bank and Coforge?" />
+                <meta property="article:published_time" content="2026-12-08T08:00:00+05:30" />
+              </head>
+              <body>
+                <h3>Federal Bank | CMP: &#8377;373.5</h3>
+                <p>Strategy: Buy | Target: Rs 385, Rs 400 | Stop-Loss: Rs 361</p>
+                <p>Recommended by Axis Direct for Swing trade.</p>
+                <h3>Coforge | CMP: Rs 2,041</h3>
+                <p>Strategy: Sell | Target: Rs 1,900 | Stop-Loss: Rs 2,100</p>
+                <p>Recommended by Anand Rathi.</p>
+              </body>
+            </html>
+        """.trimIndent()
+
+        val picks = com.example.data.repository.MoneycontrolSpotlightScraper.parseArticleHtml(
+            rawHtml = sampleHtml,
+            url = "https://www.moneycontrol.com/news/business/markets/trade-spotlight-test.html",
+        )
+        assertEquals(2, picks.size)
+
+        assertEquals("Federal Bank", picks[0].stock)
+        assertEquals(373.5, picks[0].cmp, 0.01)
+        assertEquals("BUY", picks[0].call)
+        assertEquals(listOf(385.0, 400.0), picks[0].targets)
+        assertEquals(361.0, picks[0].stopLoss ?: 0.0, 0.01)
+        assertEquals("Axis Direct", picks[0].broker)
+        assertEquals("Swing", picks[0].period)
+        assertEquals("2026-12-08", picks[0].date)
+
+        assertEquals("Coforge", picks[1].stock)
+        assertEquals(2041.0, picks[1].cmp, 0.01)
+        assertEquals("SELL", picks[1].call)
+        assertEquals(listOf(1900.0), picks[1].targets)
+        assertEquals(2100.0, picks[1].stopLoss ?: 0.0, 0.01)
+        assertEquals("Anand Rathi", picks[1].broker)
     }
 }

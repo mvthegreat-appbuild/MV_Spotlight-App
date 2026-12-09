@@ -18,13 +18,38 @@ data class AutoSyncStatus(
 
 object DailySyncScheduler {
 
-    const val UNIQUE_WORK_NAME = "daily_8am_trade_spotlight_sync"
+    const val UNIQUE_WORK_NAME = "daily_830am_trade_spotlight_sync"
+    const val UNIQUE_EVENING_WORK_NAME = "daily_8pm_trade_spotlight_sync"
+    private const val LEGACY_UNIQUE_WORK_NAME = "daily_8am_trade_spotlight_sync"
     private const val PREFS_NAME = "trade_spotlight_sync_prefs"
     private const val KEY_LAST_AUTO_SYNC_MS = "last_auto_sync_ms"
     private const val KEY_LAST_AUTO_SYNC_FAILED = "last_auto_sync_failed"
 
-    fun scheduleDaily8AmSync(context: Context) {
-        val delayMillis = calculateInitialDelayToNext8AmMillis()
+    fun scheduleDailySyncs(context: Context) {
+        val workManager = WorkManager.getInstance(context.applicationContext)
+        workManager.cancelUniqueWork(LEGACY_UNIQUE_WORK_NAME)
+
+        enqueueDailyWindow(
+            workManager = workManager,
+            uniqueWorkName = UNIQUE_WORK_NAME,
+            delayMillis = calculateInitialDelayToNext830AmMillis(),
+        )
+        enqueueDailyWindow(
+            workManager = workManager,
+            uniqueWorkName = UNIQUE_EVENING_WORK_NAME,
+            delayMillis = calculateInitialDelayToNext8PmMillis(),
+        )
+    }
+
+    fun scheduleDaily830AmSync(context: Context) {
+        scheduleDailySyncs(context)
+    }
+
+    private fun enqueueDailyWindow(
+        workManager: WorkManager,
+        uniqueWorkName: String,
+        delayMillis: Long,
+    ) {
         val constraints = Constraints.Builder()
             .setRequiredNetworkType(NetworkType.CONNECTED)
             .build()
@@ -38,21 +63,43 @@ object DailySyncScheduler {
             .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 15, TimeUnit.MINUTES)
             .build()
 
-        WorkManager.getInstance(context.applicationContext).enqueueUniquePeriodicWork(
-            UNIQUE_WORK_NAME,
+        workManager.enqueueUniquePeriodicWork(
+            uniqueWorkName,
             ExistingPeriodicWorkPolicy.KEEP,
             request,
         )
     }
 
-    fun calculateInitialDelayToNext8AmMillis(
+    fun calculateInitialDelayToNext830AmMillis(
+        nowMillis: Long = System.currentTimeMillis(),
+        timeZone: TimeZone = TimeZone.getDefault(),
+    ): Long = calculateInitialDelayToTimeMillis(
+        hourOfDay = 8,
+        minute = 30,
+        nowMillis = nowMillis,
+        timeZone = timeZone,
+    )
+
+    fun calculateInitialDelayToNext8PmMillis(
+        nowMillis: Long = System.currentTimeMillis(),
+        timeZone: TimeZone = TimeZone.getDefault(),
+    ): Long = calculateInitialDelayToTimeMillis(
+        hourOfDay = 20,
+        minute = 0,
+        nowMillis = nowMillis,
+        timeZone = timeZone,
+    )
+
+    fun calculateInitialDelayToTimeMillis(
+        hourOfDay: Int,
+        minute: Int,
         nowMillis: Long = System.currentTimeMillis(),
         timeZone: TimeZone = TimeZone.getDefault(),
     ): Long {
         val target = Calendar.getInstance(timeZone).apply {
             timeInMillis = nowMillis
-            set(Calendar.HOUR_OF_DAY, 8)
-            set(Calendar.MINUTE, 0)
+            set(Calendar.HOUR_OF_DAY, hourOfDay)
+            set(Calendar.MINUTE, minute)
             set(Calendar.SECOND, 0)
             set(Calendar.MILLISECOND, 0)
             if (timeInMillis <= nowMillis) {

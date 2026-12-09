@@ -1,0 +1,41 @@
+name: Update Trade Spotlight Picks
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 02:45 UTC = 08:15 AM IST, 03:00 UTC = 08:30 AM IST
+    - cron: '45 2 * * *'
+    - cron: '0 3 * * *'
+    # 14:15 UTC = 07:45 PM IST, 14:30 UTC = 08:00 PM IST
+    - cron: '15 14 * * *'
+    - cron: '30 14 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-picks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest Moneycontrol Trade Spotlight picks
+        run: python3 scripts/update_picks.py
+
+      - name: Commit and push updated picks.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add picks.json app/src/main/assets/picks.json
+          if git diff --cached --quiet; then
+            echo "No changes to picks.json"
+            exit 0
+          fi
+          git commit -m "chore: daily Trade Spotlight picks update"
+          git push

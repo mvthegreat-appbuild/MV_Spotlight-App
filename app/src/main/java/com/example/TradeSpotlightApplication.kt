@@ -6,6 +6,6 @@ import com.example.data.sync.DailySyncScheduler
 class TradeSpotlightApplication : Application() {
     override fun onCreate() {
         super.onCreate()
-        DailySyncScheduler.scheduleDaily8AmSync(this)
+        DailySyncScheduler.scheduleDailySyncs(this)
     }
 }

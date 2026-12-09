@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "MV Trade Spotlight"
+rootProject.name = "MV BuyCall"
 
 include(":app")
