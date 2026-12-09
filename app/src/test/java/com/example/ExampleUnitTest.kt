@@ -201,4 +201,35 @@ class ExampleUnitTest {
         assertEquals(2100.0, picks[1].stopLoss ?: 0.0, 0.01)
         assertEquals("Anand Rathi", picks[1].broker)
     }
+
+    @Test
+    fun `MoneycontrolSpotlightScraper inherits section-level broker across grouped picks`() {
+        val groupedHtml = """
+            <html>
+              <head>
+                <meta property="og:title" content="Trade Spotlight" />
+                <meta property="article:published_time" content="2026-12-08T08:00:00+05:30" />
+              </head>
+              <body>
+                <p>Here are top picks by Sudeep Shah, Head of Technical Research at SBI Securities:</p>
+                <h3>Bank of Baroda | CMP: Rs 274.5</h3>
+                <p>Strategy: Buy | Target: Rs 296 | Stop-Loss: Rs 262</p>
+                <h3>Vijaya Diagnostic Centre | CMP: Rs 1,533.6</h3>
+                <p>Strategy: Buy | Target: Rs 1,650 | Stop-Loss: Rs 1,470</p>
+                <p>Meanwhile, Osho Krishan, Senior Analyst at Angel One recommends:</p>
+                <h3>Fortis Healthcare | CMP: Rs 825</h3>
+                <p>Strategy: Buy | Target: Rs 900, Rs 925 | Stop-Loss: Rs 760</p>
+              </body>
+            </html>
+        """.trimIndent()
+
+        val picks = com.example.data.repository.MoneycontrolSpotlightScraper.parseArticleHtml(
+            rawHtml = groupedHtml,
+            url = "https://www.moneycontrol.com/news/business/markets/trade-spotlight-grouped.html",
+        )
+        assertEquals(3, picks.size)
+        assertEquals("SBI Securities", picks[0].broker)
+        assertEquals("SBI Securities", picks[1].broker)
+        assertEquals("Angel One", picks[2].broker)
+    }
 }

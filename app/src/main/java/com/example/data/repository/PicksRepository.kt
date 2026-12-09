@@ -50,8 +50,8 @@ class PicksRepository(
         val remoteJson = fetchRemoteJson()
         val remoteParsed = remoteJson?.let(::parseJson)?.takeIf { it.picks.isNotEmpty() }
 
-        // If our own repo JSON is fresh (updated within 12 hours), use it immediately.
-        if (remoteParsed != null && isFresh(remoteParsed)) {
+        // If our own repo JSON is fresh (updated within 12 hours) and has broker info, use it immediately.
+        if (remoteParsed != null && isFresh(remoteParsed) && hasBrokerInfo(remoteParsed)) {
             writeCache(remoteJson)
             return@withContext PicksFetchResult.Success(remoteParsed, DataSource.REMOTE)
         }
@@ -60,10 +60,11 @@ class PicksRepository(
         // stays completely independent and never fails if a remote repo workflow lags.
         val scraped = scraper.scrapeLatestPicks()
         if (scraped != null && scraped.picks.isNotEmpty()) {
-            val basePicks = remoteParsed?.picks
+            val basePicks = (remoteParsed?.picks
                 ?: readCache()?.let(::parseJson)?.picks
                 ?: readBundledAsset()?.let(::parseJson)?.picks
-                ?: emptyList()
+                ?: emptyList())
+                .filter { !it.broker.isNullOrBlank() }
             val merged = mergePicks(scraped, basePicks)
             writeCache(adapter.toJson(merged))
             return@withContext PicksFetchResult.Success(merged, DataSource.REMOTE)
@@ -91,6 +92,10 @@ class PicksRepository(
         }
 
         PicksFetchResult.Error("Unable to load picks. Check internet connection and try again.")
+    }
+
+    private fun hasBrokerInfo(response: PicksResponse): Boolean {
+        return response.picks.any { !it.broker.isNullOrBlank() }
     }
 
     private fun isFresh(response: PicksResponse, nowMillis: Long = System.currentTimeMillis()): Boolean {
@@ -140,7 +145,12 @@ class PicksRepository(
         for (pick in scraped.picks) {
             if (pick.date >= cutoffDate) {
                 val key = "${pick.stock.trim().lowercase(java.util.Locale.US)}|${pick.call.uppercase(java.util.Locale.US)}|${pick.date}"
-                map[key] = pick
+                val prev = map[key]
+                map[key] = if (pick.broker.isNullOrBlank() && prev != null && !prev.broker.isNullOrBlank()) {
+                    pick.copy(broker = prev.broker)
+                } else {
+                    pick
+                }
             }
         }
         val sorted = map.values.sortedWith(
@@ -209,7 +219,7 @@ class PicksRepository(
     companion object {
         const val PICKS_JSON_URL =
             "https://raw.githubusercontent.com/mvthegreat-appbuild/MV_Spotlight/main/picks.json"
-        private const val CACHE_FILENAME = "picks_cache.json"
+        private const val CACHE_FILENAME = "picks_cache_v2.json"
         private const val BUNDLED_ASSET_NAME = "picks.json"
         private const val FRESHNESS_WINDOW_MS = 12L * 60L * 60L * 1000L
 

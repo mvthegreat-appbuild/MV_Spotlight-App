@@ -45,6 +45,7 @@ KNOWN_BROKERS = [
     "JM Financial Services",
     "JM Financial",
     "Mirae Asset ShareKhan",
+    "Mirae Asset Sharekhan",
     "Sharekhan",
     "Religare Broking",
     "LKP Securities",
@@ -53,6 +54,7 @@ KNOWN_BROKERS = [
     "Bonanza",
     "Mehta Equities",
     "Samco Securities",
+    "Samco",
     "Geojit Financial Services",
     "Geojit",
     "GEPL Capital",
@@ -61,9 +63,11 @@ KNOWN_BROKERS = [
     "SBI Securities",
     "Centrum Broking",
     "Renaissance",
+    "Jainam Broking",
     "Jainam",
     "Waves Strategy Advisors",
     "Master Capital",
+    "Mastertrust",
     "Ashika Stock Broking",
     "KRChoksey",
     "Bajaj Broking",
@@ -72,9 +76,28 @@ KNOWN_BROKERS = [
     "Emkay Global",
     "Nuvama",
     "IIFL Securities",
+    "IIFL Capital",
     "5paisa",
     "Asit C Mehta",
+    "SMC Global Securities",
+    "SMC Global",
+    "Swastika Investmart",
+    "Arihant Capital",
+    "Systematix",
+    "Hem Securities",
+    "PhillipCapital",
+    "IDBI Capital",
+    "Reliance Securities",
+    "Monarch Networth",
+    "Chola Securities",
+    "BP Equities",
+    "HDFC Sky",
 ]
+
+NON_BROKER_WORDS = {
+    "moneycontrol", "nse", "bse", "nifty", "sensex", "bank nifty",
+    "technical", "derivatives", "equity", "research", "market", "markets",
+}
 
 LOOKBACK_DAYS = 10
 
@@ -191,11 +214,24 @@ def detect_broker(block: str) -> str | None:
     for broker in KNOWN_BROKERS:
         if broker.lower() in lower:
             return broker
-    m = re.search(
-        r"(?:analyst|research|broker|view)\s*(?:at|by|:)\s*([A-Z][A-Za-z0-9 &.\-]{2,35})",
-        block,
-    )
-    return m.group(1).strip(" .,;:") if m else None
+    patterns = [
+        r"(?:Research|Analyst|Strategist|Head|Director|VP|President|Founder|Advisor)[^.\n]{0,40}?\b(?:at|with|of)\s+([A-Z][A-Za-z0-9 &.]{2,36})",
+        r"(?:Recommended|Suggested|Picked|Shared|View)\s+(?:by|from)\s+([A-Z][A-Za-z0-9 &.]{2,36})",
+        r"(?:Broker|Brokerage|Analyst|Research)\s*[:\-]\s*([A-Z][A-Za-z0-9 &.]{2,36})",
+    ]
+    for pat in patterns:
+        m = re.search(pat, block)
+        if m:
+            raw = m.group(1).split("\n", 1)[0]
+            raw = re.sub(
+                r"\s+(?:has|have|recommends?|suggests?|expects?|sees?|maintains?|believes?|told|said|for|on|with|and|to)\b.*$",
+                "",
+                raw,
+                flags=re.I,
+            ).strip(" .,;:-'\"")
+            if len(raw) >= 3 and raw.lower() not in NON_BROKER_WORDS:
+                return raw
+    return None
 
 
 def detect_period(block: str) -> str | None:
@@ -216,6 +252,40 @@ def detect_period(block: str) -> str | None:
     return None
 
 
+def find_preamble_start(text: str, prev_start: int, current_header_start: int) -> int:
+    prev_block = text[prev_start:current_header_start]
+    sl_matches = list(re.finditer(r"(?:Stop[\s\-]*Loss|SL)\s*[:\-]?\s*(?:of|at)?\s*(?:Rs\.?|₹)?\s*\d[\d,]*(?:\.\d+)?", prev_block, re.I))
+    t_matches = list(re.finditer(r"(?:Targets?|Target\s*Price)\s*[:\-]\s*[^\n.;|]{1,80}", prev_block, re.I))
+    last_end = max([m.end() for m in sl_matches + t_matches], default=-1)
+    if last_end >= 0:
+        nl = prev_block.find("\n", last_end)
+        after_levels = prev_start + (nl + 1 if nl >= 0 else last_end)
+    else:
+        after_levels = max(prev_start, current_header_start - 500)
+    return max(after_levels, current_header_start - 600)
+
+
+def find_own_stock_scope_end(block: str) -> int:
+    sl_m = re.search(r"(?:Stop[\s\-]*Loss|SL)\s*[:\-]?\s*(?:of|at)?\s*(?:Rs\.?|₹)?\s*\d[\d,]*(?:\.\d+)?", block, re.I)
+    t_m = re.search(r"(?:Targets?|Target\s*Price)\s*[:\-]\s*[^\n.;|]{1,80}", block, re.I)
+    last_end = max([m.end() for m in (sl_m, t_m) if m], default=-1)
+    if last_end >= 0:
+        nl = block.find("\n", last_end)
+        after_line = nl + 1 if nl >= 0 else last_end
+        if after_line >= len(block):
+            return len(block)
+        next_nl = block.find("\n", after_line)
+        next_line_end = next_nl if next_nl >= 0 else len(block)
+        next_line = block[after_line:next_line_end].strip()
+        looks_like_next_intro = next_line.endswith(":") or bool(
+            re.search(r"\b(recommends?|here are|top picks|stock picks|ideas|bets|meanwhile)\b", next_line, re.I)
+        )
+        if looks_like_next_intro:
+            return after_line
+        return min(next_line_end, after_line + 140)
+    return min(len(block), 450)
+
+
 def parse_article_picks(raw_html: str, url: str) -> list[dict[str, Any]]:
     title = extract_title(raw_html)
     date_str = extract_date(raw_html)
@@ -228,6 +298,7 @@ def parse_article_picks(raw_html: str, url: str) -> list[dict[str, Any]]:
     )
     matches = list(header_re.finditer(text))
     picks: list[dict[str, Any]] = []
+    current_section_broker: str | None = None
 
     for idx, m in enumerate(matches):
         stock = re.sub(r"\s+", " ", m.group(1)).strip(" |:-")
@@ -239,6 +310,15 @@ def parse_article_picks(raw_html: str, url: str) -> list[dict[str, Any]]:
             continue
         if cmp_val <= 0:
             continue
+
+        leading_start = (
+            max(0, m.start() - 900)
+            if idx == 0
+            else find_preamble_start(text, matches[idx - 1].end(), m.start())
+        )
+        leading_broker = detect_broker(text[leading_start : m.start()])
+        if leading_broker:
+            current_section_broker = leading_broker
 
         start = m.end()
         end = matches[idx + 1].start() if idx + 1 < len(matches) else min(len(text), start + 1800)
@@ -296,6 +376,14 @@ def parse_article_picks(raw_html: str, url: str) -> list[dict[str, Any]]:
         if not targets and stop_loss is None:
             continue
 
+        own_end = find_own_stock_scope_end(block) if idx + 1 < len(matches) else len(block)
+        own_block = block[:own_end]
+        stock_broker = detect_broker(own_block)
+        if stock_broker:
+            current_section_broker = stock_broker
+        else:
+            stock_broker = current_section_broker
+
         picks.append(
             {
                 "stock": stock,
@@ -303,8 +391,8 @@ def parse_article_picks(raw_html: str, url: str) -> list[dict[str, Any]]:
                 "call": call,
                 "targets": targets,
                 "stop_loss": stop_loss,
-                "period": detect_period(block),
-                "broker": detect_broker(block),
+                "period": detect_period(own_block),
+                "broker": stock_broker,
                 "date": date_str,
                 "link": url,
                 "title": title,

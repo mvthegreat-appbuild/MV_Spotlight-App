@@ -176,6 +176,7 @@ class MoneycontrolSpotlightScraper(
             "JM Financial Services",
             "JM Financial",
             "Mirae Asset ShareKhan",
+            "Mirae Asset Sharekhan",
             "Sharekhan",
             "Religare Broking",
             "LKP Securities",
@@ -184,6 +185,7 @@ class MoneycontrolSpotlightScraper(
             "Bonanza",
             "Mehta Equities",
             "Samco Securities",
+            "Samco",
             "Geojit Financial Services",
             "Geojit",
             "GEPL Capital",
@@ -192,9 +194,11 @@ class MoneycontrolSpotlightScraper(
             "SBI Securities",
             "Centrum Broking",
             "Renaissance",
+            "Jainam Broking",
             "Jainam",
             "Waves Strategy Advisors",
             "Master Capital",
+            "Mastertrust",
             "Ashika Stock Broking",
             "KRChoksey",
             "Bajaj Broking",
@@ -203,8 +207,33 @@ class MoneycontrolSpotlightScraper(
             "Emkay Global",
             "Nuvama",
             "IIFL Securities",
+            "IIFL Capital",
             "5paisa",
             "Asit C Mehta",
+            "SMC Global Securities",
+            "SMC Global",
+            "Swastika Investmart",
+            "Arihant Capital",
+            "Systematix",
+            "Hem Securities",
+            "PhillipCapital",
+            "IDBI Capital",
+            "Reliance Securities",
+            "Monarch Networth",
+            "Chola Securities",
+            "BP Equities",
+            "HDFC Sky",
+        )
+
+        private val BROKER_FALLBACK_PATTERNS = listOf(
+            Regex("""(?:Research|Analyst|Strategist|Head|Director|VP|President|Founder|Advisor)[^.\n]{0,40}?\b(?:at|with|of)\s+([A-Z][A-Za-z0-9 &.]{2,36})"""),
+            Regex("""(?:Recommended|Suggested|Picked|Shared|View)\s+(?:by|from)\s+([A-Z][A-Za-z0-9 &.]{2,36})"""),
+            Regex("""(?:Broker|Brokerage|Analyst|Research)\s*[:\-]\s*([A-Z][A-Za-z0-9 &.]{2,36})"""),
+        )
+
+        private val NON_BROKER_WORDS = setOf(
+            "moneycontrol", "nse", "bse", "nifty", "sensex", "bank nifty",
+            "technical", "derivatives", "equity", "research", "market", "markets",
         )
 
         fun parseArticleHtml(
@@ -219,12 +248,24 @@ class MoneycontrolSpotlightScraper(
             if (matches.isEmpty()) return emptyList()
 
             val picks = mutableListOf<StockPick>()
+            var currentSectionBroker: String? = null
+
             for (index in matches.indices) {
                 val m = matches[index]
                 val stock = m.groupValues[1].replace(Regex("""\s+"""), " ").trim(' ', '|', ':', '-')
                 if (stock.length < 2 || stock.length > 60) continue
                 val cmp = m.groupValues[2].replace(",", "").toDoubleOrNull() ?: continue
                 if (cmp <= 0.0) continue
+
+                val leadingStart = if (index == 0) {
+                    maxOf(0, m.range.first - 900)
+                } else {
+                    val prevBlockStart = matches[index - 1].range.last + 1
+                    val prevTail = findPreambleStart(text, prevBlockStart, m.range.first)
+                    prevTail
+                }
+                val leadingContext = text.substring(leadingStart, m.range.first)
+                detectBroker(leadingContext)?.let { currentSectionBroker = it }
 
                 val start = m.range.last + 1
                 val end = if (index + 1 < matches.size) {
@@ -240,6 +281,16 @@ class MoneycontrolSpotlightScraper(
                 val stopLoss = detectStopLoss(block)
                 if (targets.isEmpty() && stopLoss == null) continue
 
+                val ownScopeEnd = if (index + 1 < matches.size) {
+                    findOwnStockScopeEnd(block)
+                } else {
+                    block.length
+                }
+                val ownBlock = block.substring(0, ownScopeEnd)
+                val stockBroker = detectBroker(ownBlock)?.also {
+                    currentSectionBroker = it
+                } ?: currentSectionBroker
+
                 picks.add(
                     StockPick(
                         stock = stock,
@@ -247,8 +298,8 @@ class MoneycontrolSpotlightScraper(
                         call = call,
                         targets = targets,
                         stopLoss = stopLoss,
-                        period = detectPeriod(block),
-                        broker = detectBroker(block),
+                        period = detectPeriod(ownBlock),
+                        broker = stockBroker,
                         date = dateStr,
                         link = url,
                         title = title,
@@ -256,6 +307,45 @@ class MoneycontrolSpotlightScraper(
                 )
             }
             return picks
+        }
+
+        private fun findPreambleStart(text: String, prevStart: Int, currentHeaderStart: Int): Int {
+            val prevBlock = text.substring(prevStart, currentHeaderStart)
+            val lastLevelMatch = listOfNotNull(
+                STOP_LOSS_REGEX.findAll(prevBlock).lastOrNull(),
+                TARGET_LINE_REGEX.findAll(prevBlock).lastOrNull(),
+            ).maxByOrNull { it.range.last }
+            val afterLevels = if (lastLevelMatch != null) {
+                val nlAfter = prevBlock.indexOf('\n', lastLevelMatch.range.last)
+                if (nlAfter >= 0) prevStart + nlAfter + 1 else prevStart + lastLevelMatch.range.last + 1
+            } else {
+                maxOf(prevStart, currentHeaderStart - 500)
+            }
+            return maxOf(afterLevels, currentHeaderStart - 600)
+        }
+
+        private fun findOwnStockScopeEnd(block: String): Int {
+            val lastLevelMatch = listOfNotNull(
+                STOP_LOSS_REGEX.findAll(block).firstOrNull(),
+                TARGET_LINE_REGEX.findAll(block).firstOrNull(),
+            ).maxByOrNull { it.range.last }
+            if (lastLevelMatch != null) {
+                val nlAfter = block.indexOf('\n', lastLevelMatch.range.last)
+                val afterLine = if (nlAfter >= 0) nlAfter + 1 else lastLevelMatch.range.last + 1
+                if (afterLine >= block.length) return block.length
+                val nextNl = block.indexOf('\n', afterLine)
+                val nextLineEnd = if (nextNl >= 0) nextNl else block.length
+                val nextLine = block.substring(afterLine, nextLineEnd).trim()
+                val looksLikeNextIntro = nextLine.endsWith(":") ||
+                    Regex("""\b(recommends?|here are|top picks|stock picks|ideas|bets|meanwhile)\b""", RegexOption.IGNORE_CASE)
+                        .containsMatchIn(nextLine)
+                return if (looksLikeNextIntro) {
+                    afterLine
+                } else {
+                    minOf(nextLineEnd, afterLine + 140)
+                }
+            }
+            return minOf(block.length, 450)
         }
 
         private fun detectCall(block: String): String {
@@ -303,10 +393,17 @@ class MoneycontrolSpotlightScraper(
         private fun detectBroker(block: String): String? {
             val lower = block.lowercase(Locale.US)
             KNOWN_BROKERS.firstOrNull { lower.contains(it.lowercase(Locale.US)) }?.let { return it }
-            val fallback = Regex(
-                """(?:analyst|research|broker|view)\s*(?:at|by|:)\s*([A-Z][A-Za-z0-9 &.\-]{2,35})""",
-            ).find(block)
-            return fallback?.groupValues?.getOrNull(1)?.trim(' ', '.', ',', ';', ':')
+            for (pattern in BROKER_FALLBACK_PATTERNS) {
+                val raw = pattern.find(block)?.groupValues?.getOrNull(1) ?: continue
+                val cleaned = raw
+                    .substringBefore('\n')
+                    .replace(Regex("""\s+(?:has|have|recommends?|suggests?|expects?|sees?|maintains?|believes?|told|said|for|on|with|and|to)\b.*$""", RegexOption.IGNORE_CASE), "")
+                    .trim(' ', '.', ',', ';', ':', '-', '\'', '"')
+                if (cleaned.length >= 3 && cleaned.lowercase(Locale.US) !in NON_BROKER_WORDS) {
+                    return cleaned
+                }
+            }
+            return null
         }
 
         private fun detectPeriod(block: String): String? {
