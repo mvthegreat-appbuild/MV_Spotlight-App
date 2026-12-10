@@ -1,8 +1,92 @@
 {
- "updated": "2026-12-09T16:05:26.434052+00:00",
+ "updated": "2026-12-10T03:31:38.479974+00:00",
  "days": 10,
- "articles": 8,
+ "articles": 9,
  "picks": [
+  {
+   "stock": "Inox India",
+   "cmp": 2.37,
+   "call": "BUY",
+   "targets": [
+    2620.0
+   ],
+   "stop_loss": 2199.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
+  },
+  {
+   "stock": "Indo-MIM",
+   "cmp": 1433.7,
+   "call": "BUY",
+   "targets": [
+    1600.0
+   ],
+   "stop_loss": 1389.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
+  },
+  {
+   "stock": "Engineers India",
+   "cmp": 318.15,
+   "call": "BUY",
+   "targets": [
+    340.0
+   ],
+   "stop_loss": 310.0,
+   "period": null,
+   "broker": "SBI Securities",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
+  },
+  {
+   "stock": "Azad Engineering",
+   "cmp": 2710.1,
+   "call": "BUY",
+   "targets": [
+    2885.0
+   ],
+   "stop_loss": 2625.0,
+   "period": "long-term",
+   "broker": "SBI Securities",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
+  },
+  {
+   "stock": "Astra Microwave Products",
+   "cmp": 1778.8,
+   "call": "BUY",
+   "targets": [
+    1900.0
+   ],
+   "stop_loss": 1730.0,
+   "period": null,
+   "broker": "SBI Securities",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
+  },
+  {
+   "stock": "Aditya Infotech",
+   "cmp": 4528.5,
+   "call": "BUY",
+   "targets": [
+    5120.0
+   ],
+   "stop_loss": 4119.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-10",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
+   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
+  },
   {
    "stock": "Raymond",
    "cmp": 1403.7,
