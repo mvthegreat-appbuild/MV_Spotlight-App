@@ -1,8 +1,126 @@
 {
- "updated": "2026-12-13T16:59:45.122670+00:00",
+ "updated": "2026-12-14T03:47:09.888178+00:00",
  "days": 10,
  "articles": 7,
  "picks": [
+  {
+   "stock": "Poonawala Fincorp",
+   "cmp": 508.1,
+   "call": "BUY",
+   "targets": [
+    560.0,
+    572.0
+   ],
+   "stop_loss": 484.0,
+   "period": null,
+   "broker": "Angel One",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "Larsen and Toubro",
+   "cmp": 4163.5,
+   "call": "BUY",
+   "targets": [
+    4440.0
+   ],
+   "stop_loss": 4090.0,
+   "period": null,
+   "broker": "Angel One",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "InterGlobe Aviation",
+   "cmp": 5820.0,
+   "call": "BUY",
+   "targets": [
+    5900.0,
+    6060.0
+   ],
+   "stop_loss": 5740.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "ITC",
+   "cmp": 305.5,
+   "call": "BUY",
+   "targets": [
+    328.0,
+    330.0
+   ],
+   "stop_loss": 287.0,
+   "period": "short-term",
+   "broker": "Anand Rathi",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "Endurance Technologies",
+   "cmp": 2757.8,
+   "call": "BUY",
+   "targets": [
+    2880.0,
+    2970.0
+   ],
+   "stop_loss": 2700.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "Ceat",
+   "cmp": 3715.5,
+   "call": "BUY",
+   "targets": [
+    3850.0,
+    3950.0
+   ],
+   "stop_loss": 3640.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "Axis Bank",
+   "cmp": 1467.5,
+   "call": "BUY",
+   "targets": [
+    1605.0,
+    1610.0
+   ],
+   "stop_loss": 1400.0,
+   "period": "short-term",
+   "broker": "Angel One",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
+  {
+   "stock": "Apollo Tyres",
+   "cmp": 456.8,
+   "call": "BUY",
+   "targets": [
+    523.0
+   ],
+   "stop_loss": 445.0,
+   "period": null,
+   "broker": "Teji Mandi",
+   "date": "2026-12-14",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
+   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
+  },
   {
    "stock": "Quess Corp",
    "cmp": 344.35,
@@ -701,132 +819,6 @@
    "date": "2026-12-04",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
    "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Trent",
-   "cmp": 3450.0,
-   "call": "BUY",
-   "targets": [
-    3780.0
-   ],
-   "stop_loss": 3285.0,
-   "period": null,
-   "broker": "Jainam",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "Sky Gold and Diamonds",
-   "cmp": 950.4,
-   "call": "BUY",
-   "targets": [
-    1070.0
-   ],
-   "stop_loss": 890.0,
-   "period": null,
-   "broker": "Jainam",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "SRF",
-   "cmp": 2612.0,
-   "call": "BUY",
-   "targets": [
-    2750.0
-   ],
-   "stop_loss": 2500.0,
-   "period": "swing",
-   "broker": "LKP Securities",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "Rubicon Research",
-   "cmp": 1971.9,
-   "call": "BUY",
-   "targets": [
-    2120.0
-   ],
-   "stop_loss": 1880.0,
-   "period": "swing",
-   "broker": "Jainam",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "L&T Technology Services",
-   "cmp": 4359.4,
-   "call": "BUY",
-   "targets": [
-    4700.0
-   ],
-   "stop_loss": 4100.0,
-   "period": null,
-   "broker": "LKP Securities",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "Honasa Consumer",
-   "cmp": 538.9,
-   "call": "BUY",
-   "targets": [
-    575.0
-   ],
-   "stop_loss": 522.0,
-   "period": null,
-   "broker": "SBI Securities",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "Deepak Fertilisers And Petrochemicals Corporation",
-   "cmp": 1525.0,
-   "call": "BUY",
-   "targets": [
-    1630.0
-   ],
-   "stop_loss": 1475.0,
-   "period": null,
-   "broker": "LKP Securities",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "Chalet Hotels",
-   "cmp": 883.6,
-   "call": "BUY",
-   "targets": [
-    940.0
-   ],
-   "stop_loss": 855.0,
-   "period": null,
-   "broker": "Jainam",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
-  },
-  {
-   "stock": "Akums Drugs and Pharmaceuticals",
-   "cmp": 802.95,
-   "call": "BUY",
-   "targets": [
-    850.0
-   ],
-   "stop_loss": 780.0,
-   "period": "long-term",
-   "broker": "SBI Securities",
-   "date": "2026-12-03",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-deepak-fertilisers-srf-akums-drugs-honasa-consumer-chalet-hotels-and-others-on-december-3-14094539.html",
-   "title": "Trade Spotlight: How should you trade Deepak Fertilisers, SRF, Akums Drugs, Honasa Consumer, Chalet Hotels, and others on December 3?- Moneycontrol.com"
   }
  ]
 }
