@@ -1,8 +1,125 @@
 {
- "updated": "2026-12-14T18:29:48.038952+00:00",
+ "updated": "2026-12-15T03:55:02.302586+00:00",
  "days": 10,
  "articles": 7,
  "picks": [
+  {
+   "stock": "Torrent Pharmaceuticals Futures",
+   "cmp": 5091.0,
+   "call": "BUY",
+   "targets": [
+    5250.0,
+    5350.0
+   ],
+   "stop_loss": 4980.0,
+   "period": "short-term",
+   "broker": "ICICI Securities",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "Larsen and Toubro Futures",
+   "cmp": 4185.0,
+   "call": "BUY",
+   "targets": [
+    4300.0,
+    4360.0
+   ],
+   "stop_loss": 4100.0,
+   "period": null,
+   "broker": "ICICI Securities",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "KFin Technologies",
+   "cmp": 1016.0,
+   "call": "BUY",
+   "targets": [
+    1060.0,
+    1090.0
+   ],
+   "stop_loss": 980.0,
+   "period": null,
+   "broker": "Mirae Asset ShareKhan",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "Just Dial",
+   "cmp": 722.45,
+   "call": "BUY",
+   "targets": [
+    780.0
+   ],
+   "stop_loss": 685.0,
+   "period": "short-term",
+   "broker": "Anand Rathi",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "HDFC Life Insurance Company",
+   "cmp": 602.2,
+   "call": "BUY",
+   "targets": [
+    650.0
+   ],
+   "stop_loss": 570.0,
+   "period": "short-term",
+   "broker": "ICICI Securities",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "HDFC AMC",
+   "cmp": 2758.0,
+   "call": "BUY",
+   "targets": [
+    2870.0,
+    2940.0
+   ],
+   "stop_loss": 2660.0,
+   "period": "swing",
+   "broker": "Mirae Asset ShareKhan",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "Coromandel International",
+   "cmp": 2049.5,
+   "call": "BUY",
+   "targets": [
+    2150.0
+   ],
+   "stop_loss": 1970.0,
+   "period": "short-term",
+   "broker": "Anand Rathi",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
+  {
+   "stock": "Alembic Pharmaceuticals",
+   "cmp": 1107.9,
+   "call": "BUY",
+   "targets": [
+    1165.0,
+    1200.0
+   ],
+   "stop_loss": 1060.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-15",
+   "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
+   "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
+  },
   {
    "stock": "Poonawala Fincorp",
    "cmp": 508.1,
@@ -57,7 +174,7 @@
    ],
    "stop_loss": 287.0,
    "period": "short-term",
-   "broker": "Anand Rathi",
+   "broker": "Angel One",
    "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
    "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
@@ -86,7 +203,7 @@
     3950.0
    ],
    "stop_loss": 3640.0,
-   "period": null,
+   "period": "swing",
    "broker": "Axis Direct",
    "date": "2026-12-14",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
@@ -174,7 +291,7 @@
    ],
    "stop_loss": 1170.0,
    "period": null,
-   "broker": "Anand Rathi",
+   "broker": "JM Financial Services",
    "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
    "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?- Moneycontrol.com"
@@ -243,7 +360,7 @@
     3480.0
    ],
    "stop_loss": 3230.0,
-   "period": null,
+   "period": "swing",
    "broker": "Samco Securities",
    "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
@@ -271,7 +388,7 @@
     1600.0
    ],
    "stop_loss": 1389.0,
-   "period": null,
+   "period": "swing",
    "broker": "Jainam",
    "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
@@ -300,7 +417,7 @@
    ],
    "stop_loss": 2625.0,
    "period": "long-term",
-   "broker": "Anand Rathi",
+   "broker": "SBI Securities",
    "date": "2026-12-10",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
    "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
@@ -371,7 +488,7 @@
    ],
    "stop_loss": 357.0,
    "period": null,
-   "broker": "Anand Rathi",
+   "broker": "Renaissance",
    "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
    "title": "Trade Spotlight: How should you trade Amber Enterprises, Apollo Hospitals, Inox India, Asahi India Glass, Bank of Baroda, Nykaa, and others on December 9?- Moneycontrol.com"
@@ -454,7 +571,7 @@
     7600.0
    ],
    "stop_loss": 6850.0,
-   "period": "Positional",
+   "period": "swing",
    "broker": "Kotak Neo",
    "date": "2026-12-09",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-amber-enterprises-apollo-hospitals-inox-india-asahi-india-glass-bank-of-baroda-nykaa-and-others-on-december-9-14099099.html",
@@ -571,7 +688,7 @@
    ],
    "stop_loss": 1180.0,
    "period": null,
-   "broker": "Anand Rathi",
+   "broker": "Mirae Asset ShareKhan",
    "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
    "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?- Moneycontrol.com"
@@ -615,7 +732,7 @@
    ],
    "stop_loss": 560.0,
    "period": null,
-   "broker": "Anand Rathi",
+   "broker": "Axis Direct",
    "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
    "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
@@ -686,139 +803,11 @@
     1280.0
    ],
    "stop_loss": 1040.0,
-   "period": null,
+   "period": "swing",
    "broker": "Angel One",
    "date": "2026-12-07",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
    "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Uno Minda",
-   "cmp": 1430.0,
-   "call": "BUY",
-   "targets": [
-    1530.0
-   ],
-   "stop_loss": 1350.0,
-   "period": null,
-   "broker": "Spark PWM",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Mazagon Dock Shipbuilders",
-   "cmp": 1946.0,
-   "call": "BUY",
-   "targets": [
-    2040.0
-   ],
-   "stop_loss": 1880.0,
-   "period": null,
-   "broker": "Samco Securities",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Kajaria Ceramics",
-   "cmp": 1249.1,
-   "call": "BUY",
-   "targets": [
-    1480.0
-   ],
-   "stop_loss": 1150.0,
-   "period": null,
-   "broker": "Spark PWM",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Jyoti CNC Automation",
-   "cmp": 1122.3,
-   "call": "BUY",
-   "targets": [
-    1380.0
-   ],
-   "stop_loss": 998.0,
-   "period": null,
-   "broker": "Spark PWM",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Honasa Consumer",
-   "cmp": 548.0,
-   "call": "BUY",
-   "targets": [
-    590.0
-   ],
-   "stop_loss": 525.0,
-   "period": null,
-   "broker": "Anand Rathi",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Fractal Analytics",
-   "cmp": 824.3,
-   "call": "BUY",
-   "targets": [
-    892.0,
-    900.0
-   ],
-   "stop_loss": 779.0,
-   "period": null,
-   "broker": "Spark PWM",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Deepak Nitrite",
-   "cmp": 1593.7,
-   "call": "BUY",
-   "targets": [
-    1700.0
-   ],
-   "stop_loss": 1530.0,
-   "period": null,
-   "broker": "Samco Securities",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Canara Bank",
-   "cmp": 128.38,
-   "call": "BUY",
-   "targets": [
-    136.0
-   ],
-   "stop_loss": 123.29,
-   "period": "long-term",
-   "broker": "JM Financial Services",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
-  },
-  {
-   "stock": "Bharat Dynamics",
-   "cmp": 1133.0,
-   "call": "BUY",
-   "targets": [
-    1222.0,
-    1280.0
-   ],
-   "stop_loss": 1070.0,
-   "period": null,
-   "broker": "JM Financial Services",
-   "date": "2026-12-04",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-fractal-analytics-uno-minda-kajaria-ceramics-honasa-consumer-and-others-on-december-4-14095567.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Fractal Analytics, Uno Minda, Kajaria Ceramics, Honasa Consumer, and others on December 4?- Moneycontrol.com"
   }
  ]
 }
