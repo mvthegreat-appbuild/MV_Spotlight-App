@@ -1,8 +1,136 @@
 {
- "updated": "2026-12-17T19:11:24.062141+00:00",
+ "updated": "2026-12-18T08:46:57.191180+00:00",
  "days": 10,
  "articles": 9,
  "picks": [
+  {
+   "stock": "Star Health and Allied Insurance Company",
+   "cmp": 617.2,
+   "call": "BUY",
+   "targets": [
+    670.0,
+    730.0
+   ],
+   "stop_loss": 545.0,
+   "period": null,
+   "broker": "JM Financial Services",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "Physicswallah",
+   "cmp": 141.63,
+   "call": "BUY",
+   "targets": [
+    152.0
+   ],
+   "stop_loss": 129.32,
+   "period": null,
+   "broker": "JM Financial Services",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "Max Healthcare Institute",
+   "cmp": 1127.0,
+   "call": "BUY",
+   "targets": [
+    1180.0
+   ],
+   "stop_loss": 1085.0,
+   "period": "swing",
+   "broker": "Samco Securities",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "GMM Pfaudler",
+   "cmp": 1610.1,
+   "call": "BUY",
+   "targets": [
+    1825.0
+   ],
+   "stop_loss": 1415.0,
+   "period": null,
+   "broker": "Spark Capital PWM",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "FSN E Commerce Ventures Nykaa",
+   "cmp": 379.1,
+   "call": "BUY",
+   "targets": [
+    410.0
+   ],
+   "stop_loss": 363.0,
+   "period": null,
+   "broker": "Spark Capital PWM",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "Blue Star",
+   "cmp": 1754.4,
+   "call": "BUY",
+   "targets": [
+    1910.0,
+    2000.0
+   ],
+   "stop_loss": 1595.0,
+   "period": null,
+   "broker": "Spark Capital PWM",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "Azad Engineering",
+   "cmp": 2721.2,
+   "call": "BUY",
+   "targets": [
+    2850.0
+   ],
+   "stop_loss": 2650.0,
+   "period": "short-term",
+   "broker": "Samco Securities",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "Alembic Pharmaceuticals",
+   "cmp": 1125.7,
+   "call": "BUY",
+   "targets": [
+    1300.0
+   ],
+   "stop_loss": 1030.0,
+   "period": null,
+   "broker": "Spark Capital PWM",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
+  {
+   "stock": "Action Construction Equipment",
+   "cmp": 1342.6,
+   "call": "BUY",
+   "targets": [
+    1420.0
+   ],
+   "stop_loss": 1305.0,
+   "period": "intraday",
+   "broker": "Samco Securities",
+   "date": "2026-12-18",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
+   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
+  },
   {
    "stock": "Sun Pharmaceutical Industries",
    "cmp": 2084.3,
@@ -906,122 +1034,6 @@
    "date": "2026-12-08",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-punjab-national-bank-wipro-pennar-industries-tata-elxsi-groww-and-others-on-december-8-14098370.html",
    "title": "Trade Spotlight: How should you trade Punjab National Bank, Wipro, Pennar Industries, Tata Elxsi, Groww, and others on December 8?- Moneycontrol.com"
-  },
-  {
-   "stock": "Zensar Technologies",
-   "cmp": 558.45,
-   "call": "BUY",
-   "targets": [
-    620.0,
-    645.0
-   ],
-   "stop_loss": 500.0,
-   "period": "swing",
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Tata Motors Commercial Vehicles",
-   "cmp": 433.55,
-   "call": "BUY",
-   "targets": [
-    465.0
-   ],
-   "stop_loss": 420.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Star Health and Allied Insurance Company",
-   "cmp": 589.0,
-   "call": "BUY",
-   "targets": [
-    610.0,
-    635.0
-   ],
-   "stop_loss": 560.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Petronet LNG",
-   "cmp": 345.0,
-   "call": "BUY",
-   "targets": [
-    360.0,
-    370.0
-   ],
-   "stop_loss": 335.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Godrej Consumer Products",
-   "cmp": 935.85,
-   "call": "BUY",
-   "targets": [
-    1005.0
-   ],
-   "stop_loss": 916.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Cohance Lifesciences",
-   "cmp": 515.6,
-   "call": "BUY",
-   "targets": [
-    600.0
-   ],
-   "stop_loss": 450.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Cipla",
-   "cmp": 1470.0,
-   "call": "BUY",
-   "targets": [
-    1539.0
-   ],
-   "stop_loss": 1448.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
-  },
-  {
-   "stock": "Bharat Dynamics",
-   "cmp": 1130.7,
-   "call": "BUY",
-   "targets": [
-    1240.0,
-    1280.0
-   ],
-   "stop_loss": 1040.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-07",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-bharat-dynamics-cohance-lifesciences-zensar-tech-cipla-godrej-consumer-products-and-others-on-december-7-14097366.html",
-   "title": "Trade Spotlight: How should you trade Bharat Dynamics, Cohance Lifesciences, Zensar Tech, Cipla, Godrej Consumer Products, and others on December 7?- Moneycontrol.com"
   }
  ]
 }
