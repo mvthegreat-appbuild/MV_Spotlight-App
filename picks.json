@@ -1,8 +1,140 @@
 {
- "updated": "2026-12-20T18:41:30.302974+00:00",
+ "updated": "2026-12-21T09:40:07.356069+00:00",
  "days": 10,
  "articles": 7,
  "picks": [
+  {
+   "stock": "KFin Technologies",
+   "cmp": 1015.0,
+   "call": "BUY",
+   "targets": [
+    1100.0,
+    1140.0
+   ],
+   "stop_loss": 920.0,
+   "period": "swing",
+   "broker": "Angle One",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Hindalco Industries",
+   "cmp": 925.6,
+   "call": "BUY",
+   "targets": [
+    975.0,
+    995.0
+   ],
+   "stop_loss": 878.0,
+   "period": null,
+   "broker": "Angle One",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Global Health",
+   "cmp": 1596.2,
+   "call": "BUY",
+   "targets": [
+    1740.0,
+    1790.0
+   ],
+   "stop_loss": 1460.0,
+   "period": "swing",
+   "broker": "Angle One",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Deepak Nitrite",
+   "cmp": 1646.6,
+   "call": "BUY",
+   "targets": [
+    1720.0,
+    1770.0
+   ],
+   "stop_loss": 1615.0,
+   "period": "short-term",
+   "broker": "Angle One",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Data Patterns India",
+   "cmp": 5095.0,
+   "call": "BUY",
+   "targets": [
+    5200.0,
+    5350.0
+   ],
+   "stop_loss": 4900.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Balkrishna Industries",
+   "cmp": 2435.0,
+   "call": "BUY",
+   "targets": [
+    2558.0
+   ],
+   "stop_loss": 2341.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Avalon Technologies",
+   "cmp": 2230.3,
+   "call": "BUY",
+   "targets": [
+    2491.0
+   ],
+   "stop_loss": 2135.0,
+   "period": "long-term",
+   "broker": "Teji Mandi",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Alkem Laboratories",
+   "cmp": 5392.5,
+   "call": "BUY",
+   "targets": [
+    5757.0
+   ],
+   "stop_loss": 5250.0,
+   "period": "swing",
+   "broker": "Teji Mandi",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
+  {
+   "stock": "Aegis Logistics",
+   "cmp": 1468.6,
+   "call": "BUY",
+   "targets": [
+    1540.0,
+    1600.0
+   ],
+   "stop_loss": 1420.0,
+   "period": null,
+   "broker": "Axis Direct",
+   "date": "2026-12-21",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
+   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
+  },
   {
    "stock": "Star Health and Allied Insurance Company",
    "cmp": 617.2,
@@ -13,7 +145,7 @@
    ],
    "stop_loss": 545.0,
    "period": null,
-   "broker": "JM Financial Services",
+   "broker": "Motilal Oswal",
    "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
    "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
@@ -27,7 +159,7 @@
    ],
    "stop_loss": 129.32,
    "period": null,
-   "broker": "JM Financial Services",
+   "broker": "Motilal Oswal",
    "date": "2026-12-18",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
    "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
@@ -170,7 +302,7 @@
    ],
    "stop_loss": 2030.0,
    "period": "short-term",
-   "broker": "Jainam",
+   "broker": "Motilal Oswal",
    "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
    "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?- Moneycontrol.com"
@@ -228,7 +360,7 @@
    ],
    "stop_loss": 2491.0,
    "period": "short-term",
-   "broker": "Jainam",
+   "broker": "Motilal Oswal",
    "date": "2026-12-17",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-rubicon-research-data-patterns-bhel-sun-pharma-solara-active-pharma-sciences-and-others-on-december-17-14105777.html",
    "title": "Trade Spotlight: How should you trade Rubicon Research, Data Patterns, BHEL, Sun Pharma, Solara Active Pharma Sciences, and others on December 17?- Moneycontrol.com"
@@ -589,7 +721,7 @@
    ],
    "stop_loss": 326.0,
    "period": null,
-   "broker": "Samco Securities",
+   "broker": "Motilal Oswal",
    "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
    "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?- Moneycontrol.com"
@@ -661,7 +793,7 @@
    ],
    "stop_loss": 1950.0,
    "period": null,
-   "broker": "Samco Securities",
+   "broker": "Motilal Oswal",
    "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
    "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?- Moneycontrol.com"
@@ -703,94 +835,10 @@
    ],
    "stop_loss": 3230.0,
    "period": null,
-   "broker": "Samco Securities",
+   "broker": "Motilal Oswal",
    "date": "2026-12-11",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-coromandel-international-ajanta-pharma-nelcast-diamond-power-infra-pidilite-industries-and-others-on-december-11-14101328.html",
    "title": "Trade Spotlight: How should you trade Coromandel International, Ajanta Pharma, Nelcast, Diamond Power Infra, Pidilite Industries, and others on December 11?- Moneycontrol.com"
-  },
-  {
-   "stock": "Inox India",
-   "cmp": 2.37,
-   "call": "BUY",
-   "targets": [
-    2620.0
-   ],
-   "stop_loss": 2199.0,
-   "period": null,
-   "broker": "Jainam",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
-  },
-  {
-   "stock": "Indo-MIM",
-   "cmp": 1433.7,
-   "call": "BUY",
-   "targets": [
-    1600.0
-   ],
-   "stop_loss": 1389.0,
-   "period": null,
-   "broker": "Jainam",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
-  },
-  {
-   "stock": "Engineers India",
-   "cmp": 318.15,
-   "call": "BUY",
-   "targets": [
-    340.0
-   ],
-   "stop_loss": 310.0,
-   "period": null,
-   "broker": "SBI Securities",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
-  },
-  {
-   "stock": "Azad Engineering",
-   "cmp": 2710.1,
-   "call": "BUY",
-   "targets": [
-    2885.0
-   ],
-   "stop_loss": 2625.0,
-   "period": "long-term",
-   "broker": "SBI Securities",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
-  },
-  {
-   "stock": "Astra Microwave Products",
-   "cmp": 1778.8,
-   "call": "BUY",
-   "targets": [
-    1900.0
-   ],
-   "stop_loss": 1730.0,
-   "period": null,
-   "broker": "SBI Securities",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
-  },
-  {
-   "stock": "Aditya Infotech",
-   "cmp": 4528.5,
-   "call": "BUY",
-   "targets": [
-    5120.0
-   ],
-   "stop_loss": 4119.0,
-   "period": null,
-   "broker": "Jainam",
-   "date": "2026-12-10",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-indo-mim-inox-india-aditya-infotech-astra-microwave-products-azad-engineering-and-others-on-december-10-14100258.html",
-   "title": "Trade Spotlight: How should you trade Indo-MIM, Inox India, Aditya Infotech, Astra Microwave Products, Azad Engineering, and others on December 10?- Moneycontrol.com"
   }
  ]
 }
