@@ -1,8 +1,107 @@
 {
- "updated": "2026-12-23T20:03:42.049301+00:00",
+ "updated": "2026-12-24T09:22:19.509965+00:00",
  "days": 10,
- "articles": 8,
+ "articles": 9,
  "picks": [
+  {
+   "stock": "eClerx Services",
+   "cmp": 1659.3,
+   "call": "BUY",
+   "targets": [
+    1750.0
+   ],
+   "stop_loss": 1600.0,
+   "period": "swing",
+   "broker": "SBI Securities",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
+  {
+   "stock": "Urban Company",
+   "cmp": 206.8,
+   "call": "BUY",
+   "targets": [
+    220.0
+   ],
+   "stop_loss": 194.0,
+   "period": "short-term",
+   "broker": "LKP Securities",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
+  {
+   "stock": "Sedemac Mechatronics",
+   "cmp": 3735.7,
+   "call": "BUY",
+   "targets": [
+    4100.0
+   ],
+   "stop_loss": 3349.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
+  {
+   "stock": "Jyoti CNC Automation",
+   "cmp": 1188.9,
+   "call": "BUY",
+   "targets": [
+    1350.0
+   ],
+   "stop_loss": 1100.0,
+   "period": null,
+   "broker": "SBI Securities",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
+  {
+   "stock": "Global Health",
+   "cmp": 1582.1,
+   "call": "BUY",
+   "targets": [
+    1750.0
+   ],
+   "stop_loss": 1494.0,
+   "period": null,
+   "broker": "Jainam",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
+  {
+   "stock": "Engineers India",
+   "cmp": 324.7,
+   "call": "BUY",
+   "targets": [
+    345.0,
+    360.0
+   ],
+   "stop_loss": 309.0,
+   "period": "swing",
+   "broker": "LKP Securities",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
+  {
+   "stock": "Aegis Logistics",
+   "cmp": 1574.1,
+   "call": "BUY",
+   "targets": [
+    1800.0
+   ],
+   "stop_loss": 1465.0,
+   "period": null,
+   "broker": "SBI Securities",
+   "date": "2026-12-24",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
+   "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
+  },
   {
    "stock": "Titan Company",
    "cmp": 4800.0,
@@ -659,7 +758,7 @@
    ],
    "stop_loss": 930.0,
    "period": null,
-   "broker": "Kotak Neo",
+   "broker": "Prabhudas Lilladher",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
    "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?- Moneycontrol.com"
@@ -728,7 +827,7 @@
     8160.0
    ],
    "stop_loss": 8980.0,
-   "period": null,
+   "period": "3 months",
    "broker": "Renaissance",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
@@ -757,7 +856,7 @@
    ],
    "stop_loss": 2565.0,
    "period": "positional",
-   "broker": "Kotak Neo",
+   "broker": "Prabhudas Lilladher",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
    "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?- Moneycontrol.com"
@@ -802,7 +901,7 @@
    ],
    "stop_loss": 980.0,
    "period": null,
-   "broker": "Mirae Asset ShareKhan",
+   "broker": "Prabhudas Lilladher",
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
    "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
@@ -845,7 +944,7 @@
    ],
    "stop_loss": 2660.0,
    "period": null,
-   "broker": "Mirae Asset ShareKhan",
+   "broker": "Prabhudas Lilladher",
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
    "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
