@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T20:06:44.919038+00:00",
+ "updated": "2026-12-25T09:30:12.739312+00:00",
  "days": 10,
- "articles": 9,
+ "articles": 8,
  "picks": [
   {
    "stock": "eClerx Services",
@@ -758,7 +758,7 @@
    ],
    "stop_loss": 930.0,
    "period": null,
-   "broker": "Prabhudas Lilladher",
+   "broker": "Kotak Neo",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
    "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?- Moneycontrol.com"
@@ -827,7 +827,7 @@
     8160.0
    ],
    "stop_loss": 8980.0,
-   "period": "3 months",
+   "period": null,
    "broker": "Renaissance",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
@@ -856,7 +856,7 @@
    ],
    "stop_loss": 2565.0,
    "period": "positional",
-   "broker": "Prabhudas Lilladher",
+   "broker": "Kotak Neo",
    "date": "2026-12-16",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-asian-paints-hdfc-life-larsen-and-toubro-coromandel-international-tech-mahindra-and-others-on-december-16-14104870.html",
    "title": "Trade Spotlight: How should you trade Asian Paints, HDFC Life, Larsen and Toubro, Coromandel International, Tech Mahindra, and others on December 16?- Moneycontrol.com"
@@ -901,7 +901,7 @@
    ],
    "stop_loss": 980.0,
    "period": null,
-   "broker": "Prabhudas Lilladher",
+   "broker": "Mirae Asset ShareKhan",
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
    "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
@@ -944,7 +944,7 @@
    ],
    "stop_loss": 2660.0,
    "period": null,
-   "broker": "Prabhudas Lilladher",
+   "broker": "Mirae Asset ShareKhan",
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
    "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
@@ -977,124 +977,6 @@
    "date": "2026-12-15",
    "link": "https://www.moneycontrol.com/news/business/ipo/trade-spotlight-how-should-you-trade-torrent-pharma-hdfc-amc-kfin-technologies-alembic-pharma-coromandel-and-others-on-december-15-14103942.html",
    "title": "Trade Spotlight: How should you trade Torrent Pharma, HDFC AMC, KFin Technologies, Alembic Pharma, Coromandel, and others on December 15?- Moneycontrol.com"
-  },
-  {
-   "stock": "Poonawala Fincorp",
-   "cmp": 508.1,
-   "call": "BUY",
-   "targets": [
-    560.0,
-    572.0
-   ],
-   "stop_loss": 484.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "Larsen and Toubro",
-   "cmp": 4163.5,
-   "call": "BUY",
-   "targets": [
-    4440.0
-   ],
-   "stop_loss": 4090.0,
-   "period": null,
-   "broker": "Angel One",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "InterGlobe Aviation",
-   "cmp": 5820.0,
-   "call": "BUY",
-   "targets": [
-    5900.0,
-    6060.0
-   ],
-   "stop_loss": 5740.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "ITC",
-   "cmp": 305.5,
-   "call": "BUY",
-   "targets": [
-    328.0,
-    330.0
-   ],
-   "stop_loss": 287.0,
-   "period": "short-term",
-   "broker": "Angel One",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "Endurance Technologies",
-   "cmp": 2757.8,
-   "call": "BUY",
-   "targets": [
-    2880.0,
-    2970.0
-   ],
-   "stop_loss": 2700.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "Ceat",
-   "cmp": 3715.5,
-   "call": "BUY",
-   "targets": [
-    3850.0,
-    3950.0
-   ],
-   "stop_loss": 3640.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "Axis Bank",
-   "cmp": 1467.5,
-   "call": "BUY",
-   "targets": [
-    1605.0,
-    1610.0
-   ],
-   "stop_loss": 1400.0,
-   "period": "short-term",
-   "broker": "Angel One",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
-  },
-  {
-   "stock": "Apollo Tyres",
-   "cmp": 456.8,
-   "call": "BUY",
-   "targets": [
-    523.0
-   ],
-   "stop_loss": 445.0,
-   "period": null,
-   "broker": "Teji Mandi",
-   "date": "2026-12-14",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-ceat-endurance-technologies-interglobe-aviation-apollo-tyres-axis-bank-and-others-on-december-14-14102938.html",
-   "title": "Trade Spotlight: How should you trade Ceat, Endurance Technologies, InterGlobe Aviation, Apollo Tyres, Axis Bank, and others on December 14?- Moneycontrol.com"
   }
  ]
 }
