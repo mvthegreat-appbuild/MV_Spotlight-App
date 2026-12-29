@@ -1,8 +1,143 @@
 {
- "updated": "2026-12-28T23:54:44.377758+00:00",
+ "updated": "2026-12-29T10:00:31.538155+00:00",
  "days": 10,
  "articles": 6,
  "picks": [
+  {
+   "stock": "Sona BLW Precision Forgings",
+   "cmp": 1005.0,
+   "call": "BUY",
+   "targets": [
+    1080.0,
+    1120.0,
+    1200.0
+   ],
+   "stop_loss": 940.0,
+   "period": "3 days",
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "PNB Housing Finance",
+   "cmp": 1113.9,
+   "call": "BUY",
+   "targets": [
+    1195.0
+   ],
+   "stop_loss": 1055.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "Kotak Mahindra Bank",
+   "cmp": 516.75,
+   "call": "BUY",
+   "targets": [
+    540.0,
+    555.0
+   ],
+   "stop_loss": 504.0,
+   "period": null,
+   "broker": "Mirae Asset ShareKhan",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "HCL Technologies",
+   "cmp": 1410.0,
+   "call": "BUY",
+   "targets": [
+    1490.0
+   ],
+   "stop_loss": 1355.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "Exide Industries",
+   "cmp": 414.35,
+   "call": "BUY",
+   "targets": [
+    432.0,
+    445.0,
+    460.0
+   ],
+   "stop_loss": 388.0,
+   "period": null,
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "Cipla",
+   "cmp": 1538.9,
+   "call": "BUY",
+   "targets": [
+    1580.0,
+    1600.0,
+    1650.0
+   ],
+   "stop_loss": 1470.0,
+   "period": null,
+   "broker": "Kantilal Chagganlal Securities",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "Bajaj Healthcare",
+   "cmp": 485.2,
+   "call": "BUY",
+   "targets": [
+    510.0,
+    530.0
+   ],
+   "stop_loss": 461.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "Allied Blenders and Distillers",
+   "cmp": 836.9,
+   "call": "BUY",
+   "targets": [
+    900.0,
+    930.0
+   ],
+   "stop_loss": 800.0,
+   "period": null,
+   "broker": "Mirae Asset ShareKhan",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
+  {
+   "stock": "Adani Ports and Special Economic Zone",
+   "cmp": 1835.8,
+   "call": "BUY",
+   "targets": [
+    1925.0
+   ],
+   "stop_loss": 1770.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2026-12-29",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
+   "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
+  },
   {
    "stock": "Trent",
    "cmp": 3211.0,
@@ -154,7 +289,7 @@
     5085.0
    ],
    "stop_loss": 4267.0,
-   "period": null,
+   "period": "3 days",
    "broker": "Samco Securities",
    "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
@@ -197,7 +332,7 @@
    ],
    "stop_loss": 194.0,
    "period": "short-term",
-   "broker": "Motilal Oswal",
+   "broker": "LKP Securities",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
    "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
@@ -210,7 +345,7 @@
     4100.0
    ],
    "stop_loss": 3349.0,
-   "period": null,
+   "period": "3 days",
    "broker": "Jainam",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
@@ -254,7 +389,7 @@
    ],
    "stop_loss": 309.0,
    "period": "swing",
-   "broker": "Motilal Oswal",
+   "broker": "LKP Securities",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
    "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
@@ -379,7 +514,7 @@
     220.0
    ],
    "stop_loss": 199.0,
-   "period": "short-term",
+   "period": "3 days",
    "broker": "Kotak Neo",
    "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
@@ -538,7 +673,7 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": null,
+   "period": "3 days",
    "broker": "GEPL Capital",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
@@ -597,7 +732,7 @@
     1790.0
    ],
    "stop_loss": 1460.0,
-   "period": "swing",
+   "period": "3 days",
    "broker": "Angle One",
    "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
@@ -689,134 +824,6 @@
    "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
    "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Star Health and Allied Insurance Company",
-   "cmp": 617.2,
-   "call": "BUY",
-   "targets": [
-    670.0,
-    730.0
-   ],
-   "stop_loss": 545.0,
-   "period": null,
-   "broker": "JM Financial Services",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "Physicswallah",
-   "cmp": 141.63,
-   "call": "BUY",
-   "targets": [
-    152.0
-   ],
-   "stop_loss": 129.32,
-   "period": null,
-   "broker": "JM Financial Services",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "Max Healthcare Institute",
-   "cmp": 1127.0,
-   "call": "BUY",
-   "targets": [
-    1180.0
-   ],
-   "stop_loss": 1085.0,
-   "period": "swing",
-   "broker": "Samco Securities",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "GMM Pfaudler",
-   "cmp": 1610.1,
-   "call": "BUY",
-   "targets": [
-    1825.0
-   ],
-   "stop_loss": 1415.0,
-   "period": null,
-   "broker": "Spark Capital PWM",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "FSN E Commerce Ventures Nykaa",
-   "cmp": 379.1,
-   "call": "BUY",
-   "targets": [
-    410.0
-   ],
-   "stop_loss": 363.0,
-   "period": null,
-   "broker": "Spark Capital PWM",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "Blue Star",
-   "cmp": 1754.4,
-   "call": "BUY",
-   "targets": [
-    1910.0,
-    2000.0
-   ],
-   "stop_loss": 1595.0,
-   "period": null,
-   "broker": "Spark Capital PWM",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "Azad Engineering",
-   "cmp": 2721.2,
-   "call": "BUY",
-   "targets": [
-    2850.0
-   ],
-   "stop_loss": 2650.0,
-   "period": "short-term",
-   "broker": "Samco Securities",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "Alembic Pharmaceuticals",
-   "cmp": 1125.7,
-   "call": "BUY",
-   "targets": [
-    1300.0
-   ],
-   "stop_loss": 1030.0,
-   "period": null,
-   "broker": "Spark Capital PWM",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
-  },
-  {
-   "stock": "Action Construction Equipment",
-   "cmp": 1342.6,
-   "call": "BUY",
-   "targets": [
-    1420.0
-   ],
-   "stop_loss": 1305.0,
-   "period": "intraday",
-   "broker": "Samco Securities",
-   "date": "2026-12-18",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-physicswallah-blue-star-alembic-pharma-gmm-pfaudler-max-healthcare-institute-and-others-on-december-18-14106615.html",
-   "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max Healthcare Institute, and others on December 18?- Moneycontrol.com"
   }
  ]
 }
