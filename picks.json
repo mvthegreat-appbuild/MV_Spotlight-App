@@ -1,8 +1,110 @@
 {
- "updated": "2026-12-29T21:25:50.613936+00:00",
+ "updated": "2026-12-30T09:53:53.213373+00:00",
  "days": 10,
- "articles": 6,
+ "articles": 7,
  "picks": [
+  {
+   "stock": "Tata Consultancy Services",
+   "cmp": 2470.7,
+   "call": "BUY",
+   "targets": [
+    2650.0
+   ],
+   "stop_loss": 2380.0,
+   "period": "positional",
+   "broker": "Kotak Neo",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
+  {
+   "stock": "Endurance Technologies",
+   "cmp": 3070.6,
+   "call": "BUY",
+   "targets": [
+    3200.0,
+    3400.0
+   ],
+   "stop_loss": 2940.0,
+   "period": "swing",
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
+  {
+   "stock": "Delhivery",
+   "cmp": 459.7,
+   "call": "BUY",
+   "targets": [
+    490.0
+   ],
+   "stop_loss": 445.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
+  {
+   "stock": "Crompton Greaves Consumer Electricals",
+   "cmp": 218.69,
+   "call": "BUY",
+   "targets": [
+    242.0
+   ],
+   "stop_loss": 204.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
+  {
+   "stock": "Chalet Hotels",
+   "cmp": 945.6,
+   "call": "BUY",
+   "targets": [
+    990.0,
+    1000.0,
+    1030.0
+   ],
+   "stop_loss": 915.0,
+   "period": null,
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
+  {
+   "stock": "Britannia Industries",
+   "cmp": 4713.8,
+   "call": "BUY",
+   "targets": [
+    5040.0
+   ],
+   "stop_loss": 4550.0,
+   "period": null,
+   "broker": "Kotak Neo",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
+  {
+   "stock": "Billionbrains Garage Ventures Groww",
+   "cmp": 245.31,
+   "call": "BUY",
+   "targets": [
+    260.0,
+    270.0
+   ],
+   "stop_loss": 236.0,
+   "period": null,
+   "broker": "Waves Strategy Advisors",
+   "date": "2026-12-30",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
+   "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
+  },
   {
    "stock": "Sona BLW Precision Forgings",
    "cmp": 1005.0,
@@ -13,7 +115,7 @@
     1200.0
    ],
    "stop_loss": 940.0,
-   "period": "3 days",
+   "period": "long-term",
    "broker": "Kantilal Chagganlal Securities",
    "date": "2026-12-29",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
@@ -289,7 +391,7 @@
     5085.0
    ],
    "stop_loss": 4267.0,
-   "period": "3 days",
+   "period": null,
    "broker": "Samco Securities",
    "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
@@ -345,7 +447,7 @@
     4100.0
    ],
    "stop_loss": 3349.0,
-   "period": "3 days",
+   "period": null,
    "broker": "Jainam",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
@@ -514,7 +616,7 @@
     220.0
    ],
    "stop_loss": 199.0,
-   "period": "3 days",
+   "period": "short-term",
    "broker": "Kotak Neo",
    "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
@@ -673,7 +775,7 @@
     345.0
    ],
    "stop_loss": 250.0,
-   "period": "3 days",
+   "period": null,
    "broker": "GEPL Capital",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
@@ -732,7 +834,7 @@
     1790.0
    ],
    "stop_loss": 1460.0,
-   "period": "3 days",
+   "period": "swing",
    "broker": "Angle One",
    "date": "2026-12-21",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
