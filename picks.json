@@ -1,8 +1,137 @@
 {
- "updated": "2026-12-31T20:59:07.200556+00:00",
+ "updated": "2027-01-01T10:13:43.313150+00:00",
  "days": 10,
  "articles": 8,
  "picks": [
+  {
+   "stock": "Mahanagar Gas",
+   "cmp": 1109.6,
+   "call": "BUY",
+   "targets": [
+    1180.0
+   ],
+   "stop_loss": 1075.0,
+   "period": null,
+   "broker": "Anand Rathi",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "MRF",
+   "cmp": 135025.0,
+   "call": "BUY",
+   "targets": [
+    141000.0
+   ],
+   "stop_loss": 131500.0,
+   "period": "long-term",
+   "broker": "Samco Securities",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "Jyoti CNC Automation",
+   "cmp": 1229.8,
+   "call": "BUY",
+   "targets": [
+    1380.0
+   ],
+   "stop_loss": 1145.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "Honasa Consumer",
+   "cmp": 582.0,
+   "call": "BUY",
+   "targets": [
+    615.0
+   ],
+   "stop_loss": 562.0,
+   "period": null,
+   "broker": "Samco Securities",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "Hindustan Petroleum Corporation",
+   "cmp": 396.0,
+   "call": "BUY",
+   "targets": [
+    423.0,
+    432.0
+   ],
+   "stop_loss": 379.0,
+   "period": "positional",
+   "broker": "Spark PWM",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "HCL Technologies",
+   "cmp": 1434.5,
+   "call": "BUY",
+   "targets": [
+    1530.0
+   ],
+   "stop_loss": 1365.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "GAIL India",
+   "cmp": 182.26,
+   "call": "BUY",
+   "targets": [
+    197.0,
+    211.0
+   ],
+   "stop_loss": 167.0,
+   "period": "Positional",
+   "broker": "JM Financial Services",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "Emami",
+   "cmp": 436.8,
+   "call": "BUY",
+   "targets": [
+    475.0,
+    495.0
+   ],
+   "stop_loss": 404.0,
+   "period": null,
+   "broker": "JM Financial Services",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
+  {
+   "stock": "Eicher Motors",
+   "cmp": 8485.5,
+   "call": "BUY",
+   "targets": [
+    9600.0
+   ],
+   "stop_loss": 7880.0,
+   "period": null,
+   "broker": "Spark PWM",
+   "date": "2027-01-01",
+   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-emami-hcl-technologies-jyoti-cnc-automation-eicher-motors-honasa-consumer-mrf-and-others-on-january-1-14114808.html",
+   "title": "Trade Spotlight: How should you trade Emami, HCL Technologies, Jyoti CNC Automation, Eicher Motors, Honasa Consumer, MRF, and others on January 1?- Moneycontrol.com"
+  },
   {
    "stock": "Tata Consumer Products",
    "cmp": 1057.2,
@@ -12,7 +141,7 @@
    ],
    "stop_loss": 1080.0,
    "period": null,
-   "broker": "LKP Securities",
+   "broker": "Anand Rathi",
    "date": "2026-12-31",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-nykaa-hitachi-energy-gabriel-india-solar-industries-gujarat-fluorochemicals-and-others-on-december-31-14114194.html",
    "title": "Trade Spotlight: How should you trade Nykaa, Hitachi Energy, Gabriel India, Solar Industries, Gujarat Fluorochemicals, and others on December 31?- Moneycontrol.com"
@@ -153,7 +282,7 @@
    ],
    "stop_loss": 445.0,
    "period": null,
-   "broker": "Kotak Neo",
+   "broker": "Anand Rathi",
    "date": "2026-12-30",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-endurance-technologies-groww-chalet-hotels-360-one-wam-crompton-greaves-and-others-on-december-30-14113423.html",
    "title": "Trade Spotlight: How should you trade Endurance Technologies, Groww, Chalet Hotels, 360 ONE WAM, Crompton Greaves, and others on December 30?- Moneycontrol.com"
@@ -228,7 +357,7 @@
    ],
    "stop_loss": 940.0,
    "period": "long-term",
-   "broker": "Kantilal Chagganlal Securities",
+   "broker": "Anand Rathi",
    "date": "2026-12-29",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-kotak-mahindra-bank-allied-blenders-bajaj-healthcare-pnb-housing-finance-hcl-tech-and-others-on-december-29-14112770.html",
    "title": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing Finance, HCL Tech, and others on December 29?- Moneycontrol.com"
@@ -504,7 +633,7 @@
    ],
    "stop_loss": 4267.0,
    "period": null,
-   "broker": "Samco Securities",
+   "broker": "Anand Rathi",
    "date": "2026-12-28",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-syngene-state-bank-of-india-bluestone-jewellery-astra-microwave-engineers-india-and-others-on-december-28-14112106.html",
    "title": "Trade Spotlight: How should you trade Syngene, State Bank of India, BlueStone Jewellery, Astra Microwave, Engineers India, and others on December 28?- Moneycontrol.com"
@@ -560,7 +689,7 @@
    ],
    "stop_loss": 3349.0,
    "period": null,
-   "broker": "Jainam",
+   "broker": "Anand Rathi",
    "date": "2026-12-24",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html",
    "title": "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?- Moneycontrol.com"
@@ -729,7 +858,7 @@
    ],
    "stop_loss": 199.0,
    "period": "short-term",
-   "broker": "Kotak Neo",
+   "broker": "Anand Rathi",
    "date": "2026-12-23",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-engineers-india-titan-company-acutaas-chemicals-paras-defence-l-t-technology-and-others-on-december-23-14109785.html",
    "title": "Trade Spotlight: How should you trade Engineers India, Titan Company, Acutaas Chemicals, Paras Defence, L&T Technology, and others on December 23?- Moneycontrol.com"
@@ -888,7 +1017,7 @@
    ],
    "stop_loss": 250.0,
    "period": null,
-   "broker": "GEPL Capital",
+   "broker": "Anand Rathi",
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
    "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?- Moneycontrol.com"
@@ -906,138 +1035,6 @@
    "date": "2026-12-22",
    "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-titan-avanti-feeds-zydus-wellness-metropolis-healthcare-data-patterns-india-and-others-on-december-22-14108854.html",
    "title": "Trade Spotlight: How should you trade Titan, Avanti Feeds, Zydus Wellness, Metropolis Healthcare, Data Patterns India, and others on December 22?- Moneycontrol.com"
-  },
-  {
-   "stock": "KFin Technologies",
-   "cmp": 1015.0,
-   "call": "BUY",
-   "targets": [
-    1100.0,
-    1140.0
-   ],
-   "stop_loss": 920.0,
-   "period": "swing",
-   "broker": "Angle One",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Hindalco Industries",
-   "cmp": 925.6,
-   "call": "BUY",
-   "targets": [
-    975.0,
-    995.0
-   ],
-   "stop_loss": 878.0,
-   "period": null,
-   "broker": "Angle One",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Global Health",
-   "cmp": 1596.2,
-   "call": "BUY",
-   "targets": [
-    1740.0,
-    1790.0
-   ],
-   "stop_loss": 1460.0,
-   "period": "swing",
-   "broker": "Angle One",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Deepak Nitrite",
-   "cmp": 1646.6,
-   "call": "BUY",
-   "targets": [
-    1720.0,
-    1770.0
-   ],
-   "stop_loss": 1615.0,
-   "period": "short-term",
-   "broker": "Angle One",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Data Patterns India",
-   "cmp": 5095.0,
-   "call": "BUY",
-   "targets": [
-    5200.0,
-    5350.0
-   ],
-   "stop_loss": 4900.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Balkrishna Industries",
-   "cmp": 2435.0,
-   "call": "BUY",
-   "targets": [
-    2558.0
-   ],
-   "stop_loss": 2341.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Avalon Technologies",
-   "cmp": 2230.3,
-   "call": "BUY",
-   "targets": [
-    2491.0
-   ],
-   "stop_loss": 2135.0,
-   "period": "long-term",
-   "broker": "Teji Mandi",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Alkem Laboratories",
-   "cmp": 5392.5,
-   "call": "BUY",
-   "targets": [
-    5757.0
-   ],
-   "stop_loss": 5250.0,
-   "period": "swing",
-   "broker": "Teji Mandi",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
-  },
-  {
-   "stock": "Aegis Logistics",
-   "cmp": 1468.6,
-   "call": "BUY",
-   "targets": [
-    1540.0,
-    1600.0
-   ],
-   "stop_loss": 1420.0,
-   "period": null,
-   "broker": "Axis Direct",
-   "date": "2026-12-21",
-   "link": "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-avalon-technologies-alkem-labs-data-patterns-aegis-logistics-global-health-and-others-on-december-21-14108078.html",
-   "title": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics, Global Health, and others on December 21?- Moneycontrol.com"
   }
  ]
 }
